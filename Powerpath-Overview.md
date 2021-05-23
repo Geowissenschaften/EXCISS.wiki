@@ -1,0 +1,1 @@
+![Powerpath](images/software/component_overview_power_path.png)
